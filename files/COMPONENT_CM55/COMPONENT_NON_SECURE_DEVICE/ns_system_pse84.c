@@ -31,6 +31,10 @@
 #include "cy_syspm_pdcm.h"
 #include "cybsp.h"
 
+#if defined(__cplusplus)
+extern "C" {
+#endif
+
 /*******************************************************************************
 * SystemCoreClockUpdate()
 *******************************************************************************/
@@ -160,5 +164,9 @@ void SystemCoreClockSetup (uint32_t systemCoreClk_freq_hz, uint32_t ahb_freq_hz)
 
     cy_AhbFreqHz = ahb_freq_hz;
 }
+
+#if defined(__cplusplus)
+}
+#endif
 
 /* [] END OF FILE */

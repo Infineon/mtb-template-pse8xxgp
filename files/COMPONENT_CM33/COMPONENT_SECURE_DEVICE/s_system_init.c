@@ -25,6 +25,10 @@
 
 #include <stdio.h>
 
+#if defined(__cplusplus)
+extern "C" {
+#endif
+
 void SystemInitStage2(void);
 
 
@@ -42,3 +46,7 @@ void SystemInitStage2(void)
 
     return;
 }
+
+#if defined(__cplusplus)
+}
+#endif

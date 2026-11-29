@@ -29,6 +29,10 @@
 #include "cy_sysclk.h"
 #include "cy_syspm_pdcm.h"
 
+#if defined(__cplusplus)
+extern "C" {
+#endif
+
 
 
 /*******************************************************************************
@@ -135,4 +139,8 @@ void SystemCoreClockUpdate (void)
     cy_AhbFreqHz = Cy_SysClk_ClkHfGetFrequency(0UL);
 }
 
-/* [] END OF FILE */
+#if defined(__cplusplus)
+}
+#endif
+
+

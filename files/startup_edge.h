@@ -27,6 +27,10 @@
 #define STARTUP_EDGE_H_
 #include "cy_device_headers.h"
 
+#if defined(__cplusplus)
+extern "C" {
+#endif
+
 #if defined (CY_DOXYGEN) || defined (CY_DEVICE_PSE84_A0) || defined (CY_DEVICE_PSE84) /* Declarations for PSE84 */
 
 #define ARMV8M_FIXED_EXP_NR     (15u)
@@ -93,5 +97,9 @@
 extern ExecFuncPtr __s_vector_table[] ; /**< secure vector table in secure SRAM */
 
 #endif /* defined (CY_DOXYGEN) || defined (CY_DEVICE_PSE84_A0) || defined (CY_DEVICE_PSE84)  */
+
+#if defined(__cplusplus)
+}
+#endif
 
 #endif /* STARTUP_EDGE_H_ */

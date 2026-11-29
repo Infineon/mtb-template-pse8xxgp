@@ -34,6 +34,11 @@
 #include "cy_device_headers.h"
 #include "startup_edge.h"
 #include "partition_ARMCM33.h"
+
+#if defined(__cplusplus)
+extern "C" {
+#endif
+
 CY_MISRA_FP_BLOCK_START('MISRA C-2012 Rule 8.6', 3, \
 'Checked manually. The definition is a part of linker script or application.')
 CY_MISRA_DEVIATE_BLOCK_START('ARRAY_VS_SINGLETON', 1, \
@@ -488,3 +493,7 @@ CY_MISRA_BLOCK_END('MISRA C-2012 Rule 18.3')
 CY_MISRA_BLOCK_END('MISRA C-2012 Rule 18.1')
 CY_MISRA_BLOCK_END('ARRAY_VS_SINGLETON')
 CY_MISRA_BLOCK_END('MISRA C-2012 Rule 8.6')
+
+#if defined(__cplusplus)
+}
+#endif

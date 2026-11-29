@@ -2613,8 +2613,10 @@ typedef enum {
 
 #define PDM0_BASE                               0x44400000UL
 #define PDM0                                    ((PDM_Type*) PDM0_BASE)                                           /* 0x44400000 */
+#define PDM0_CH0                                ((PDM_CH_Type*) &PDM0->CH[0])                                     /* 0x44408000 */
 #define PDM0_CH1                                ((PDM_CH_Type*) &PDM0->CH[1])                                     /* 0x44408100 */
 #define PDM0_CH2                                ((PDM_CH_Type*) &PDM0->CH[2])                                     /* 0x44408200 */
+#define PDM0_CH3                                ((PDM_CH_Type*) &PDM0->CH[3])                                     /* 0x44408300 */
 #define PDM0_CH4                                ((PDM_CH_Type*) &PDM0->CH[4])                                     /* 0x44408400 */
 #define PDM0_CH5                                ((PDM_CH_Type*) &PDM0->CH[5])                                     /* 0x44408500 */
 
